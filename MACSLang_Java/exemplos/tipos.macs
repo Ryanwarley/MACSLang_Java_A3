@@ -1,0 +1,8 @@
+var inteiro: int = 7;
+var decimal: float = 2.5;
+var letra: char = 'A';
+var ativo: bool = true;
+var nome: string = "MACSLang";
+print(nome + ": " + letra);
+print(inteiro + decimal);
+print(ativo);

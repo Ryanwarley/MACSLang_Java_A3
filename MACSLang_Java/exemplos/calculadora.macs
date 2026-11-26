@@ -1,0 +1,4 @@
+var a: int = 10;
+var b: int = 20;
+var soma: int = a + b;
+print(soma);

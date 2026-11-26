@@ -1,0 +1,75 @@
+JDK 21 / Linux — testes da estrutura src/out
+
+=== calculadora.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[OK] Análise semântica
+[OK] Geração de código: out/Programa.java e out/Programa.class
+30
+
+=== condicional.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[OK] Análise semântica
+[OK] Geração de código: out/Programa.java e out/Programa.class
+Maior de idade
+
+=== erro_argumento.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[ERRO - Semântico] Tipos incompatíveis: int e string
+
+=== erro_condicao.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[ERRO - Semântico] Tipos incompatíveis: bool e int
+
+=== erro_lexico.macs: PASSOU ===
+[ERRO - Léxico] Linha 1: caractere inválido: @
+
+=== erro_retorno.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[ERRO - Semântico] Tipos incompatíveis: int e string
+
+=== erro_semantico.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[ERRO - Semântico] Tipos incompatíveis: int e string
+
+=== erro_sintatico.macs: PASSOU ===
+[OK] Análise léxica
+[ERRO - Sintático] Linha 2: Esperado ;; encontrado print
+
+=== erro_variavel.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[ERRO - Semântico] Variável não declarada: inexistente
+
+=== fatorial.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[OK] Análise semântica
+[OK] Geração de código: out/Programa.java e out/Programa.class
+Digite um número para calcular o fatorial:
+O fatorial de 5 é 120
+
+=== repeticao.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[OK] Análise semântica
+[OK] Geração de código: out/Programa.java e out/Programa.class
+1
+2
+3
+4
+5
+
+=== tipos.macs: PASSOU ===
+[OK] Análise léxica
+[OK] Análise sintática
+[OK] Análise semântica
+[OK] Geração de código: out/Programa.java e out/Programa.class
+MACSLang: A
+9.5
+true
