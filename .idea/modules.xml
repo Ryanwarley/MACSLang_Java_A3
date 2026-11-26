@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/MACSLang_Java_Organizado.iml" filepath="$PROJECT_DIR$/MACSLang_Java_Organizado.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MACSLang_Java.iml" filepath="$PROJECT_DIR$/MACSLang_Java.iml" />
     </modules>
   </component>
 </project>
